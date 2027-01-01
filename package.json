@@ -17,9 +17,9 @@
     "check": "npm run lint && npm run typecheck && npm test"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
-    "@types/node": "^26.6.6",
-    "tsx": "^4.23.15",
-    "typescript": "^7.0.2"
+    "@biomejs/biome": "2.6.12",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.17",
+    "typescript": "^7.1.2"
   }
 }
